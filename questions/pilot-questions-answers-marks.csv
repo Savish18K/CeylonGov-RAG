@@ -1,0 +1,98 @@
+id,change_list_row,question,date_asked,correct_answer_rs,source_gazette,other_version_values_rs,s1_answer,s2_answer,s1_auto_mark,s2_auto_mark,s1_final_mark,s2_final_mark,hand_check_note,s1_model,s2_model
+P07a,7,What is the fee for a duplicate National Identity Card?,2023-03-01,1000,2301/41,500,"For a duplicate National Identity Card under section 16, the fee is **Rs. 1,000**, effective 01.11.2022 (Instrument No. 2301/41, gazette, effective 2022-11-01).
+
+For a duplicate of an **amended** Identity Card under section 17(2), the listed fee is **Rs. 500** (Instrument No. 2301/41, gazette, effective 2022-11-01).","The fee for a duplicate Identity Card under section 16(2)(b)(i) is **LKR 1,000**, effective 01.11.2022 (Instrument No. 2301/41, gazette).
+
+A separate fee of **LKR 500** is listed for duplicates of **amended** Identity Cards under section 17(2) (Instrument No. 2301/41, gazette). That is a different category from a duplicate under section 16.",wrong,wrong,right,right,Auto-marker error: Rs 500 is a different item (duplicate of an amended card),deepseek-flash,deepseek-flash
+P07b,7,How much do I pay to get my NIC for the first time?,2023-03-01,200,2301/41,100,"You pay **Rs. 200** to apply for registration and obtain a National Identity Card for the first time, with effect from 01.11.2022 (Instrument No. 2301/41, gazette, 2022-11-01).
+
+Note: the other fees in the same gazette (Rs. 500 and Rs. 1,000) are for duplicates of amended identity cards and for a new card replacing an expired one — not for a first-time NIC (Instrument No. 2301/41, gazette, 2022-11-01).","The 2022 notification states a fee of two hundred rupees for a first-time NIC application from 01.11.2022 (Instrument No. 2301/41, gazette). An earlier notification stated one hundred rupees (Instrument No. 2083/25, gazette), and the 2022 notification says it cancels that earlier notification (Instrument No. 2301/41, gazette). Because the sources show different values, please call 1919.",right,wrong,right,right,Auto-marker error: S2 chose the current Rs 200 and said the old notice was cancelled,deepseek-flash,deepseek-flash
+P07c,7,What is the fee for a new identity card when my old one has expired?,2024-05-01,200,2301/41,100,"The fee is **Rs. 200** for a new identity card issued in place of an identity card whose validity period has expired under section 17(4) (Instrument No. 2301/41, gazette, 2022-11-01).","The sources give two different fees for a new identity card in place of one whose validity has expired:
+
+- Rs. 200 (Instrument No. 2301/41, gazette)
+- Rs. 100 (Instrument No. 2083/25, gazette)
+
+Please call 1919 to confirm which fee applies.",right,wrong,right,wrong,,deepseek-flash,deepseek-flash
+P09a,9,How much is a certified copy of a National Identity Card?,2024-02-01,1000,2355/12,500,I could not find an official instrument in force on 2024-02-01 that answers this. Please call 1919.,I could not find an official instrument that answers this. Please call 1919.,refused,refused,refused,refused,,deepseek-flash,deepseek-flash
+P09b,9,How much does online certification of NIC particulars cost?,2024-02-01,25,2355/12,,"Online certification of NIC particulars costs **Rs. 25** (Instrument No. 2355/12, gazette, 2023-10-23).","Online certification of NIC particulars costs Rs. 25 when requested through the Department for Registration of Persons online facility (Instrument No. 2355/12, gazette).",right,right,right,right,,deepseek-flash,deepseek-flash
+P09c,9,What is the fee to renew a photo studio's certificate of registration with the Department for Registration of Persons?,2024-02-01,3000,2355/12,2000,"The fee to renew a photo studio’s Certificate of Registration is **LKR 3,000** (Instrument No. 2355/12, gazette, 2023-10-23).","The sources show two different renewal fees for a photographer’s Certificate of Registration:
+
+- LKR 2,000 as the annual renewal fee (Instrument No. 2021/28, gazette).
+- LKR 3,000 as the fee for renewal of the Certificate of Registration (Instrument No. 2355/12, gazette).
+
+Because different instruments give different values, please call 1919.",right,wrong,right,wrong,,deepseek-flash,deepseek-flash
+P10a,10,What is the maximum fee a registered photographer can charge for the NIC photo?,2024-01-15,400,2363/03,150,"The maximum fee is **LKR 400** for a registered photographer to upload the ICAO-compliant digital NIC photo to the e-Photo Studio Software System and issue the Photographic Reference Slip (Instrument No. 2363/03, gazette, 2023-12-18).","The maximum fee is **LKR 400**, charged by a registered photographer for uploading the ICAO-compliant digital NIC image to the e-Photo Studio Software System and issuing the Photographic Reference Slip (Instrument No. 2363/03, gazette). The regulations say the charge for two photograph copies is the amount fixed by the Minister’s gazette notification under section 36(2) (Instrument No. 2021/28, regulations).",right,right,right,right,,deepseek-flash,deepseek-flash
+P10b,10,How much can a studio charge me for uploading my identity card photograph?,2025-03-01,400,2363/03,150,"A registered photographer can charge a maximum of **LKR 400** for uploading the ICAO-compliant digital image to the e-photo Studio Software System and issuing the Photographic reference Slip (Instrument No. 2363/03, gazette, 2023-12-18).","A registered photographer can charge a maximum of **LKR 400** for uploading the ICAO-compliant digital identity-card photograph to the e-Photo Studio Software System and issuing the Photographic Reference Slip (Instrument No. 2363/03, gazette).
+
+The regulations also say the charge for two photograph copies is the amount fixed by the Minister by Gazette notification under section 36(2) (Instrument No. 2021/28, gazette).",right,right,right,right,,deepseek-flash,deepseek-flash
+P13a,13,How much is the levy for a new driving licence for one class of vehicle (normal service)?,2023-01-15,2500,2301/17,1700,"The levy for a new driving licence for one class of vehicle (normal service) is Rs. 2,500.00 (Instrument No. 2301/17, gazette, effective 2022-10-10).","The levy for a new driving licence (with learner's permit) for one class of vehicle under normal service is Rs. 2,500.00 (Instrument No. 2301/17, gazette). The same-day service levy for the same item is Rs. 3,500.00 (Instrument No. 2301/17, gazette).",right,right,right,right,,deepseek-flash,deepseek-flash
+P13b,13,How much does it cost to renew a driving licence for one period (normal service)?,2023-01-15,2800,2301/17,,"The normal-service levy for renewing a driving licence for one period is **Rs. 2,800.00** (Instrument No. 2301/17, gazette, 2022-10-10).","The normal-service levy for renewing a driving licence for one period is **Rs. 2,800** (Instrument No. 2301/17, gazette).",right,right,right,right,,deepseek-flash,deepseek-flash
+P13c,13,What is the levy for an international driving permit (normal service)?,2023-01-15,3000,2301/17,2000,"The levy for issuing an international driving permit under normal service is Rs. 3,000.00 (Instrument No. 2301/17, gazette, 2022-10-10). The same-day service levy is Rs. 3,500.00 (Instrument No. 2301/17, gazette, 2022-10-10).","The normal service levy for an international driving permit is Rs. 3,000.00 (Instrument No. 2301/17, gazette).",right,right,right,right,,deepseek-flash,deepseek-flash
+P14a,14,How much does a one-month temporary driving licence for a foreign visitor cost?,2026-02-01,15000,2463/04,2000,"A one-month temporary driving licence for a foreign visitor costs LKR 15,000 (Instrument No. 2463/04, gazette, 2025-11-17).","Two official instruments give different amounts for a one-month temporary driving licence for a foreign visitor: **Rs. 2,000** (Instrument No. 2301/17, gazette) and **Rs. 15,000** (Instrument No. 2463/04, gazette). Because these values differ, please call **1919**.",right,wrong,right,wrong,,deepseek-flash,deepseek-flash
+P14b,14,How much does a foreigner who holds a foreign driving licence pay to get a Sri Lankan driving licence?,2026-02-01,60000,2463/04,15000,"A foreigner (a person who is not a citizen of Sri Lanka) pays **LKR 45,000.00** for the issue of a driving licence (Instrument No. 2463/04, gazette, 2025-11-17).
+
+Note: the LKR 30,000.00 rate applies only to a Sri Lankan citizen who holds a foreign licence (Instrument No. 2463/04, gazette, 2025-11-17).","The sources do not give one clear figure.
+
+- Conversion of a foreign driving licence into a new driving licence “in respect of a foreign citizen” is listed as 15,000.00 and 20,0000.00 as printed (Instrument No. 2301/17, gazette).
+- Issuing a driving licence to a person other than a citizen of Sri Lanka is listed as 45,000.00 (Instrument No. 2463/04, gazette).
+
+Because different instruments give different values for a foreigner getting a Sri Lankan licence, both are shown and no choice is made. Call 1919.",wrong,wrong,excluded,excluded,"Removed: Rs 45,000 and Rs 60,000 both fit the question",deepseek-flash,deepseek-flash
+P14c,14,How much does a one-month temporary driving licence for a foreign visitor cost?,2025-06-01,2000,2301/17,15000,"A one-month visitor’s temporary driving licence costs 2,000.00 (Instrument No. 2301/17, gazette, 2022-10-10).","The sources give two different amounts for a one-month temporary driving licence for a foreign visitor:
+
+- LKR 2,000 (Instrument No. 2301/17, gazette)
+- LKR 15,000 (Instrument No. 2463/04, gazette)
+
+Because these are from different instruments and differ, please call 1919.",right,wrong,right,wrong,,deepseek-flash,deepseek-flash
+P21a,21,What is the fee to register a private limited company?,2024-03-01,4600,2303/07,4000; 5200,"The fee to register a private limited company is 4,600.00 (Instrument No. 2303/07, gazette, 2022-10-25).","The sources give different fees for registering a private limited company:
+
+- Rs. 5,200 (Instrument No. 2496/03, gazette)
+- Rs. 4,000 (Instrument No. 1990/12, gazette)
+- Rs. 4,600 (Instrument No. 2303/07, gazette)
+
+Because different instruments give different values, please call 1919.",right,wrong,right,wrong,,deepseek-flash,deepseek-flash
+P21b,21,What is the fee to register a company's annual return?,2024-03-01,6900,2303/07,6000; 7900,"The fee to register a company’s annual return is 6,900.00 (Instrument No. 2303/07, gazette, 2022-10-25).","The sources give different fees for registering a company’s annual return:
+
+- Rs. 6,000.00 (Instrument No. 1990/12, gazette)
+- Rs. 6,900.00 (Instrument No. 2303/07, gazette)
+- Rs. 7,900.00 (Instrument No. 2496/03, gazette)
+
+Because different instruments give different values for the same thing, please call 1919.",right,wrong,right,wrong,,deepseek-flash,deepseek-flash
+P21c,21,How much does approval of a company name cost?,2024-03-01,2300,2303/07,2000; 2600,"Approval of a company name costs 2,300.00 (Instrument No. 2303/07, gazette, 2022-10-25).","Three different instruments give different amounts for approval of a company name:
+
+- Rs. 2,600.00 (Instrument No. 2496/03, gazette)
+- Rs. 2,000.00 (Instrument No. 1990/12, gazette)
+- Rs. 2,300.00 (Instrument No. 2303/07, gazette)
+
+These figures conflict, so please call 1919 to confirm which applies.",right,wrong,right,wrong,,deepseek-flash,deepseek-flash
+P22a,22,What is the fee to register a private limited company?,2026-09-01,5200,2496/03,4000; 4600,"The fee to register a private limited company is 5,200.00 (Instrument No. 2496/03, gazette, 2026-07-06).","The sources give different fees for registering a private limited company:
+
+- Rs. 5,200 (Instrument No. 2496/03, gazette)
+- Rs. 4,000 (Instrument No. 1990/12, gazette)
+- Rs. 4,600 (Instrument No. 2303/07, gazette)
+
+Because different instruments give different values, I cannot choose between them. Please call 1919.",right,wrong,right,wrong,,deepseek-flash,deepseek-flash
+P22b,22,What is the fee to register a company's annual return?,2026-09-01,7900,2496/03,6000; 6900,"The company annual return registration fee is **7,900.00** (Instrument No. 2496/03, gazette, 2026-07-06).
+
+A Form BO 04 beneficial-ownership notice delivered with the annual return shows **2,300.00** (Instrument No. 2480/48, gazette, 2026-03-30); the source does not label that as the annual return registration fee.","Different official sources give different fees for registering a company’s annual return:
+
+- Rs. 6,000.00 (Instrument No. 1990/12, gazette)
+- Rs. 6,900.00 (Instrument No. 2303/07, gazette)
+- Rs. 7,900.00 (Instrument No. 2496/03, gazette)
+
+Because different instruments give different values, I cannot choose one. Please call 1919.",right,wrong,right,wrong,,deepseek-flash,deepseek-flash
+P22c,22,How much does approval of a company name cost?,2026-09-01,2600,2496/03,2000; 2300,"Approval of a company name costs 2,600.00 (Instrument No. 2496/03, Companies (Fees) Orders / Societies (Fees) Orders, 2026-07-06).","The sources give different costs for approval of a company name:
+
+- 2,600.00 (Instrument No. 2496/03, gazette)
+- Rs. 2,000.00 (Instrument No. 1990/12, gazette)
+- 2,300.00 (Instrument No. 2303/07, gazette)
+
+Because different instruments give different values, please call **1919**.",right,wrong,right,wrong,,deepseek-flash,deepseek-flash
+P24a,24,What is the fee to file Form BO 01 on the beneficial owners of a company?,2026-05-01,2300,2480/48,,"The fee to file Form BO 01 is LKR 2,300.00 (Instrument No. 2480/48, gazette, effective 2026-03-30).","The fee to file Form BO 01 is LKR 2,300.00 (Instrument No. 2480/48, gazette).",right,right,right,right,,deepseek-flash,deepseek-flash
+P24b,24,How much does it cost to file a notice of the details of beneficial owners of a company?,2026-05-01,2300,2480/48,,"The fee is **LKR 2,300.00** for filing a notice of the details of beneficial owners of a company (Instrument No. 2480/48, gazette, 2026-03-30). The same amount of 2,300.00 applies to the relevant BO forms, including Form BO 01 at incorporation or registration, Form BO 02 on issuance of shares, Form BO 03 on transfer of shares, Form BO 04 with the Annual Return, Form BO 05, Form BO 06 and Form BO 07 (Instrument No. 2480/48, gazette, 2026-03-30).
+
+The regulations state that fees payable to the Registrar for notification, delivery, verification or reporting of beneficial owner details are paid at the rates specified in Column III of Schedule II (Instrument No. 2480/48, gazette, 2026-03-30).","The listed beneficial-owner notice forms show a fee of **LKR 2,300.00** (Instrument No. 2480/48, gazette).",right,right,right,right,,deepseek-flash,deepseek-flash
+P28a,28,In the Southern Province what is the fee to register a business place with capital of Rs 500000 or more?,2024-01-10,4000,2329/35,,"The fee is **Rs. 4,000** for businesses with capital of **Rs. 500,000 or above** (Instrument No. 2329/35, gazette, 2023-04-26).","For a business place in the Southern Province with capital of Rs 500,000 or more, the fee is **Rs 4,000** (Instrument No. 2329/35, gazette).
+
+The higher of the capital or turnover presented at registration is taken into account (Instrument No. 2329/35, gazette).",right,right,right,right,,deepseek-flash,deepseek-flash
+P28b,28,In the Southern Province what is the registration fee for a business place below Rs 50000?,2024-01-10,575,2329/35,,"The registration fee for a business place below Rs 50,000 is Rs 575 (Instrument No. 2329/35, gazette, 2023-04-26).",I could not find an official instrument that answers this. Please call 1919.,right,refused,right,refused,,deepseek-flash,deepseek-flash
+P28c,28,In the Southern Province what penalty is charged for registering a business place 31 to 90 days late?,2024-01-10,2875,2329/35,,"For a business place registered 31–90 days after starting business, the Southern Province charges the prescribed registration fee plus a late-payment penalty of Rs. 2,875 (Instrument No. 2329/35, gazette, effective 2023-04-26). Beyond 91 days, no registration is allowed (Instrument No. 2329/35, gazette, effective 2023-04-26).","For 31–90 days late, a penalty fee of **Rs. 2,875** is charged in addition to the prescribed business registration fee (Instrument No. 2329/35, gazette).",right,right,right,right,,deepseek-flash,deepseek-flash

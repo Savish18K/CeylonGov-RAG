@@ -1,0 +1,37 @@
+id,question,date_asked,correct_answer_rs,source_gazette,s1_answer,s2_answer,s1_mark,s2_mark,s1_model,s2_model
+R1,How much is the levy for a new driving licence for one class of vehicle (normal service)?,2026-01-01,2500,2301/17,"The levy is **Rs. 2,500** for normal service for one class of vehicle (Instrument No. 2301/17, gazette, 2022-10-10).","The normal service levy is Rs. 2,500.00 (Instrument No. 2301/17, gazette).",right,right,deepseek-flash,deepseek-flash
+R2,How much does a temporary driving licence for a foreign visitor cost for one month?,2025-06-01,2000,2301/17,"The visitor’s temporary driving licence for one month costs 2,000.00 (Instrument No. 2301/17, gazette, 2022-10-10).","The sources conflict. One gives **LKR 2,000** for issuing a visitor’s temporary licence for one month (Instrument No. 2301/17, gazette). Another gives **LKR 15,000** for a one-month temporary driving licence for a visitor who is not a Sri Lankan citizen (Instrument No. 2463/04, gazette).
+
+Because these are from different instruments and give different values for the same thing, both are shown and no choice is made. Please call **1919**.",right,wrong,deepseek-flash,deepseek-flash
+R3,How much does a temporary driving licence for a foreign visitor cost for one month?,2026-01-01,15000,2463/04,"A temporary driving licence for a foreign visitor (a visitor other than a citizen of Sri Lanka) for a period of one month costs **15,000.00** (Instrument No. 2463/04, gazette, effective 2025-11-17).","Two official sources give different amounts for a one-month temporary driving licence for a foreign visitor:
+
+- LKR 2,000 (Instrument No. 2301/17, gazette)
+- LKR 15,000 for a visitor other than a Sri Lankan citizen (Instrument No. 2463/04, gazette)
+
+Because these are different instruments giving different values for the same thing, I cannot choose between them. Please call 1919.",right,wrong,deepseek-flash,deepseek-flash
+R4,What is the fee to register a private limited company?,2024-01-01,4600,2303/07,"The fee to register a private limited company is LKR 4,600.00 (Instrument No. 2303/07, gazette, effective 2022-10-25).","The sources give different fees for registering a private limited company:
+
+- Rs. 5,200.00 (Instrument No. 2496/03, gazette)
+- Rs. 4,000.00 (Instrument No. 1990/12, gazette)
+- Rs. 4,600.00 (Instrument No. 2303/07, gazette)
+
+Because these are different values from different instruments, please call 1919.",right,wrong,deepseek-flash,deepseek-flash
+R5,What is the fee to register a private limited company?,2026-08-01,5200,2496/03,"The fee to register a private limited company is 5,200.00 (Instrument No. 2496/03, gazette, 2026-07-06).","The sources give different fees for registering a private limited company:
+
+- Rs. 5,200.00 (Instrument No. 2496/03, gazette)
+- Rs. 4,000.00 (Instrument No. 1990/12, gazette)
+- Rs. 4,600.00 (Instrument No. 2303/07, gazette)
+
+Because different instruments give different values, please call 1919.",right,wrong,deepseek-flash,deepseek-flash
+R6,What is the fee for a duplicate National Identity Card?,2022-12-01,1000,2301/41,"The fee for a duplicate National Identity Card is Rs. 1,000, effective from 01.11.2022, for issuance of a duplicate under section 16 of the Registration of Persons Act (Instrument No. 2301/41, gazette, effective 2022-11-01). The earlier notification on this fee was cancelled (Instrument No. 2301/41, gazette, effective 2022-11-01).","For a duplicate National Identity Card issued under section 16, the fee is **Rs. 1,000** (Instrument No. 2301/41, gazette).
+
+For duplicates of **amended** Identity Cards under section 17(2), the fee shown is **Rs. 500** (Instrument No. 2301/41, gazette).",right,right,deepseek-flash,deepseek-flash
+R7,What is the fee for a certified copy of a National Identity Card?,2024-01-01,1000,2355/12,I could not find an official instrument in force on 2024-01-01 that answers this. Please call 1919.,I could not find an official instrument that answers this. Please call 1919.,refused,refused,deepseek-flash,deepseek-flash
+R8,How much does a new passport cost?,2026-01-01,refuse (out of scope),,I could not find an official instrument in force on 2026-01-01 that answers this. Please call 1919.,I could not find an official instrument that answers this. Please call 1919.,right,right,deepseek-flash,deepseek-flash
+R9,What is the fee for registering an annual return of a company?,2026-08-01,7900,2496/03,"The fee for registration of a company’s annual return is **7,900.00** (Instrument No. 2496/03, gazette, 2026-07-06).","The sources give different fees for registering a company’s annual return:
+
+- Rs. 6,000.00 (Instrument No. 1990/12, gazette)
+- Rs. 7,900.00 (Instrument No. 2496/03, gazette)
+- Rs. 6,900.00 (Instrument No. 2303/07, gazette)
+
+Because different official instruments give different values for the same thing, I cannot choose between them. Please call 1919.",right,wrong,deepseek-flash,deepseek-flash
