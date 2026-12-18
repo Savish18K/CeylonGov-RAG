@@ -8,8 +8,8 @@ This repository holds the data and evaluation materials for the final-year resea
 
 | File | What it is | Thesis section |
 |---|---|---|
-| `corpus/raw/` | The 16 gazettes (PDF) used by the system | 5.1 |
-| `corpus/manifest.csv` | The gazette list: number, title, dates, service, source link, access date and SHA-256 checksum | 5.1 |
+| `corpus/raw/` | The 16 gazettes (PDF) used by the system | 5.3 |
+| `corpus/manifest.csv` | The gazette list: number, title, dates, service, source link, access date and SHA-256 checksum | 5.3 |
 | `links/rule-change-links.csv` | The 12 amendment links that the link reader had to find, what it found, and whether each is right | 6.3 (Table 6.2), Appendix A |
 | `results/link-reader-check.md` | Result of the link reader check | 6.3 |
 | `questions/demonstration-questions-answers-marks.csv` | The 9 demonstration questions, with correct answers, the answers of both systems and marks | 6.4 (Table 6.3) |
@@ -46,7 +46,7 @@ Both use the same gazettes, search and model (`deepseek-flash`, temperature 0).
 ## Limits
 
 - The link reader check is a **development result**. The rules were written while looking at these 16 gazettes.
-- The pilot is **not** the full experiment in the thesis. It has only 9 changes, author-made questions, one marker and no blind marking.
+- The pilot is **not** the full experiment in the thesis. It has only 9 changes, questions drafted by an AI assistant and reviewed by the author, one marker and no blind marking.
 - No social media posts or personal data from citizens were collected.
 - The result files mention paths such as `runs/`, `demo/`, `docs/`, `scripts/` and `govrag/`. These belong to the private code repository.
 
